@@ -1,11 +1,9 @@
-
-fastapi
+fastapi==0.128.0
 uvicorn
 python-multipart
 streamlit
 requests
 pypdf
-sentence-transformers
 qdrant-client
 groq
 python-dotenv
